@@ -33,3 +33,4 @@ venv.bak/
 # Large data files
 data/
 *.tar.gz
+logs/
